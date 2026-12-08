@@ -6,4 +6,3 @@ class SearchPage:
     def search_product(self, product_name):
         self.search_box.fill(product_name)
         self.search_box.press("Enter")
-        self.page.wait_for_timeout(1000)
