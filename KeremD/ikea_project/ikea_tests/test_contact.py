@@ -1,4 +1,4 @@
-import time
+
 
 from playwright.sync_api import expect
 from ikea_pages.contact_page import ContactPage
@@ -15,4 +15,5 @@ class TestContact:
 
         expect(page).to_have_url("https://www.ikea.com/us/en/customer-service/contact-us/")
         expect(page.get_by_role("heading", name="Contact us")).to_be_visible()
-        time.sleep(3)
+
+        page.wait_for_timeout(3000)
