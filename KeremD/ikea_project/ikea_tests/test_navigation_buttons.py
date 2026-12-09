@@ -1,5 +1,5 @@
 from globals import URL
-from ikea_pages.navigation_page import NavigationPage
+from ikea_pages.navigation_buttons_page import NavigationPage
 
 
 class TestNavigation:

@@ -3,7 +3,7 @@
 from playwright.sync_api import expect
 
 from globals import URL
-from ikea_pages.contact_page import ContactPage
+from ikea_pages.contact_us_page import ContactPage
 
 
 class TestContact:
